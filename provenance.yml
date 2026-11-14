@@ -14,6 +14,12 @@ artifacts:
   capabilities/bluesky-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/observations-2026-11-11.jsonl:
+    method: unknown
+    evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
   collections/bluesky-actor-profiles-api.opencollection.json:
     method: derived
     evidence: openapi/bluesky-actor-profiles-api
@@ -158,13 +164,19 @@ artifacts:
   collections/bluesky.postman_collection.json:
     method: derived
     evidence: openapi/bluesky
+  data-license/bluesky-data-license.yml:
+    method: harvested
+    evidence: declared in the artifact
+  eligibility/bluesky-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
   finops/bluesky-finops.yml:
     method: generated
     evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -228,6 +240,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-02T082323.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   openapi/_original/bluesky-openapi.yml:
@@ -309,6 +324,9 @@ artifacts:
   plans/bluesky-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
+  privacy/bluesky-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/bluesky-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
@@ -323,4 +341,7 @@ artifacts:
     evidence: declared in the artifact
   sla/bluesky-sla.yml:
     method: generated
+    evidence: declared in the artifact
+  terms/bluesky-terms-of-service.yml:
+    method: harvested
     evidence: declared in the artifact
