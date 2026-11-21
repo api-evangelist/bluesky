@@ -176,7 +176,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-06T143934.yml:
+  kin/checks-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -243,6 +243,9 @@ artifacts:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-11-13T214628.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   openapi/_original/bluesky-openapi.yml:
@@ -321,6 +324,75 @@ artifacts:
   openapi/bluesky-video-api-openapi.yml:
     method: derived
     evidence: paths are a subset of openapi/_original/ (split from the harvested spec)
+  overlays/bluesky-actor-profiles-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-administration-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-chat-actors-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-chat-moderation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-content-labels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-conversations-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-feeds-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-identity-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-labels-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-moderation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-notifications-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-communication-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-moderation-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-server-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-sets-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-settings-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-signatures-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-ozone-team-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-repository-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-server-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-social-graph-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-sync-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/bluesky-video-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   plans/bluesky-plans-pricing.yml:
     method: generated
     evidence: declared in the artifact
@@ -338,9 +410,6 @@ artifacts:
     evidence: no authorship recorded
   security/bluesky-vulnerability-disclosure.yml:
     method: searched
-    evidence: declared in the artifact
-  sla/bluesky-sla.yml:
-    method: generated
     evidence: declared in the artifact
   terms/bluesky-terms-of-service.yml:
     method: harvested
