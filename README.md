@@ -123,6 +123,43 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Bluesky Agentic Access](https://apis.io/agentic-access/bluesky/bluesky-agentic-access/)
 
+#### JSON Schema (60)
+
+The data models the API reads and writes.
+
+- [AppBskyActorDefsPreferences](https://apis.io/schemas/bluesky/bluesky-app-bsky-actor-defs-preferences/)
+- [AppBskyActorDefsProfileView](https://apis.io/schemas/bluesky/bluesky-app-bsky-actor-defs-profile-view/)
+- [AppBskyActorDefsProfileViewBasic](https://apis.io/schemas/bluesky/bluesky-app-bsky-actor-defs-profile-view-basic/)
+- [AppBskyActorDefsProfileViewDetailed](https://apis.io/schemas/bluesky/bluesky-app-bsky-actor-defs-profile-view-detailed/)
+- [AppBskyFeedDefsFeedViewPost](https://apis.io/schemas/bluesky/bluesky-app-bsky-feed-defs-feed-view-post/)
+- [AppBskyFeedDefsGeneratorView](https://apis.io/schemas/bluesky/bluesky-app-bsky-feed-defs-generator-view/)
+- [AppBskyFeedDefsInteraction](https://apis.io/schemas/bluesky/bluesky-app-bsky-feed-defs-interaction/)
+- [AppBskyFeedDefsPostView](https://apis.io/schemas/bluesky/bluesky-app-bsky-feed-defs-post-view/)
+- [AppBskyFeedDefsThreadViewPost](https://apis.io/schemas/bluesky/bluesky-app-bsky-feed-defs-thread-view-post/)
+- [AppBskyGraphDefsListView](https://apis.io/schemas/bluesky/bluesky-app-bsky-graph-defs-list-view/)
+- [AppBskyGraphDefsNotFoundActor](https://apis.io/schemas/bluesky/bluesky-app-bsky-graph-defs-not-found-actor/)
+- [AppBskyGraphDefsRelationship](https://apis.io/schemas/bluesky/bluesky-app-bsky-graph-defs-relationship/)
+- [AppBskyGraphDefsStarterPackView](https://apis.io/schemas/bluesky/bluesky-app-bsky-graph-defs-starter-pack-view/)
+- [AppBskyGraphDefsStarterPackViewBasic](https://apis.io/schemas/bluesky/bluesky-app-bsky-graph-defs-starter-pack-view-basic/)
+- [AppBskyLabelerDefsLabelerView](https://apis.io/schemas/bluesky/bluesky-app-bsky-labeler-defs-labeler-view/)
+- [AppBskyLabelerDefsLabelerViewDetailed](https://apis.io/schemas/bluesky/bluesky-app-bsky-labeler-defs-labeler-view-detailed/)
+- [AppBskyNotificationListNotificationsNotification](https://apis.io/schemas/bluesky/bluesky-app-bsky-notification-list-notifications-notification/)
+- [AppBskyVideoDefsJobStatus](https://apis.io/schemas/bluesky/bluesky-app-bsky-video-defs-job-status/)
+- [ChatBskyConvoDefsConvoView](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-convo-view/)
+- [ChatBskyConvoDefsDeletedMessageView](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-deleted-message-view/)
+- [ChatBskyConvoDefsLogCreateMessage](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-log-create-message/)
+- [ChatBskyConvoDefsLogDeleteMessage](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-log-delete-message/)
+- [ChatBskyConvoDefsMessageInput](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-message-input/)
+- [ChatBskyConvoDefsMessageView](https://apis.io/schemas/bluesky/bluesky-chat-bsky-convo-defs-message-view/)
+- [ChatBskyModerationGetActorMetadataMetadata](https://apis.io/schemas/bluesky/bluesky-chat-bsky-moderation-get-actor-metadata-metadata/)
+- …and 35 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Bluesky Context](https://apis.io/jsonld/bluesky/bluesky-context/)
+
 #### Collections (25)
 
 Postman and Open Collection request collections.
@@ -153,11 +190,40 @@ Postman and Open Collection request collections.
 - [Bluesky Social Actor Profiles Sync API](https://apis.io/collections/bluesky/open-bluesky-sync-api/)
 - [Bluesky Social Actor Profiles Video API](https://apis.io/collections/bluesky/open-bluesky-video-api/)
 
-#### Governance rules (1)
+#### Overlays (23)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Bluesky Actor Profiles Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-actor-profiles-api-phrasing-overlay/)
+- [Bluesky Administration Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-administration-api-phrasing-overlay/)
+- [Bluesky Chat Actors Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-chat-actors-api-phrasing-overlay/)
+- [Bluesky Chat Moderation Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-chat-moderation-api-phrasing-overlay/)
+- [Bluesky Content Labels Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-content-labels-api-phrasing-overlay/)
+- [Bluesky Conversations Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-conversations-api-phrasing-overlay/)
+- [Bluesky Feeds Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-feeds-api-phrasing-overlay/)
+- [Bluesky Identity Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-identity-api-phrasing-overlay/)
+- [Bluesky Labels Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-labels-api-phrasing-overlay/)
+- [Bluesky Moderation Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-moderation-api-phrasing-overlay/)
+- [Bluesky Notifications Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-notifications-api-phrasing-overlay/)
+- [Bluesky Ozone Communication Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-communication-api-phrasing-overlay/)
+- [Bluesky Ozone Moderation Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-moderation-api-phrasing-overlay/)
+- [Bluesky Ozone Server Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-server-api-phrasing-overlay/)
+- [Bluesky Ozone Sets Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-sets-api-phrasing-overlay/)
+- [Bluesky Ozone Settings Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-settings-api-phrasing-overlay/)
+- [Bluesky Ozone Signatures Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-signatures-api-phrasing-overlay/)
+- [Bluesky Ozone Team Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-ozone-team-api-phrasing-overlay/)
+- [Bluesky Repository Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-repository-api-phrasing-overlay/)
+- [Bluesky Server Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-server-api-phrasing-overlay/)
+- [Bluesky Social Graph Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-social-graph-api-phrasing-overlay/)
+- [Bluesky Sync Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-sync-api-phrasing-overlay/)
+- [Bluesky Video Api Phrasing Overlay](https://apis.io/overlays/bluesky/bluesky-video-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Bluesky — asyncapi rules](https://apis.io/rules/bluesky/bluesky-asyncapi-spectral-rules/)
+- [Bluesky API Rules](https://apis.io/rules/bluesky/bluesky-rules/)
 
 #### Security (3)
 

@@ -1,0 +1,21 @@
+meta {
+  name: Search Actors
+  type: http
+  seq: 6
+}
+
+get {
+  url: {{baseUrl}}/xrpc/app.bsky.actor.searchActors?q=api
+  body: none
+  auth: bearer
+}
+
+params:query {
+  q: api
+  ~limit: 
+  ~cursor: 
+}
+
+auth:bearer {
+  token: {{token}}
+}

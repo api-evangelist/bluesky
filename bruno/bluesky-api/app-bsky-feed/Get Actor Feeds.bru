@@ -1,0 +1,21 @@
+meta {
+  name: Get Actor Feeds
+  type: http
+  seq: 2
+}
+
+get {
+  url: {{baseUrl}}/xrpc/app.bsky.feed.getActorFeeds?actor=kinlane.bsky.social
+  body: none
+  auth: bearer
+}
+
+params:query {
+  actor: kinlane.bsky.social
+  ~limit: 
+  ~cursor: 
+}
+
+auth:bearer {
+  token: {{token}}
+}

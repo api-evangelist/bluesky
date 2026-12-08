@@ -1,0 +1,30 @@
+meta {
+  name: Search Posts
+  type: http
+  seq: 17
+}
+
+get {
+  url: {{baseUrl}}/xrpc/app.bsky.feed.searchPosts?q=art
+  body: none
+  auth: bearer
+}
+
+params:query {
+  q: art
+  ~sort: 
+  ~since: 
+  ~until: 
+  ~mentions: 
+  ~author: 
+  ~lang: 
+  ~domain: 
+  ~url: 
+  ~tag: 
+  ~limit: 
+  ~cursor: 
+}
+
+auth:bearer {
+  token: {{token}}
+}
